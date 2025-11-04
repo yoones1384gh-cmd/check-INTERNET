@@ -11,10 +11,10 @@ import java.util.List;
 public class InnerAdapter extends RecyclerView.Adapter<InnerAdapter.InnerViewHolder> {
 
     private List<user> users;
-    private OnUserClickListener listener;
+    private OnUserClickListenerr listener;
     private int groupPosition;
 
-    public InnerAdapter(List<user> users, OnUserClickListener listener, int groupPosition) {
+    public InnerAdapter(List<user> users, OnUserClickListenerr listener, int groupPosition) {
         this.users = users;
         this.listener = listener;
         this.groupPosition = groupPosition;

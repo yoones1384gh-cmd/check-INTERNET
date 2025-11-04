@@ -12,9 +12,9 @@ import java.util.List;
 public class OuterAdapter extends RecyclerView.Adapter<OuterAdapter.OuterViewHolder> {
 
     private List<group> groups;
-    private OnUserClickListener listener;
+    private OnUserClickListenerr listener;
 
-    public OuterAdapter(List<group> groups, OnUserClickListener listener) {
+    public OuterAdapter(List<group> groups, OnUserClickListenerr listener) {
         this.groups = groups;
         this.listener = listener;
     }
